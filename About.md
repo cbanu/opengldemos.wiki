@@ -12,4 +12,6 @@ QR code for Android Market:
 
 Screenshots:
 
-[http://cosminbanu.brite.ro/projects/android/opengl/ss1.png](http://cosminbanu.brite.ro/projects/android/opengl/screenshot1.png)  [http://cosminbanu.brite.ro/projects/android/opengl/ss2.png](http://cosminbanu.brite.ro/projects/android/opengl/screenshot2.png)
+![http://cosminbanu.brite.ro/projects/android/opengl/ss1.png](http://cosminbanu.brite.ro/projects/android/opengl/screenshot1.png)
+
+![http://cosminbanu.brite.ro/projects/android/opengl/ss2.png](http://cosminbanu.brite.ro/projects/android/opengl/screenshot2.png)
