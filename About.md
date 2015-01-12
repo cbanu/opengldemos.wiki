@@ -1,4 +1,4 @@
-This is a port of [http://nehe.gamedev.net NeHe's tutorials] for the Android platform. The code is primarily targeted for Android 1.5, and tested on an HTC Magic. My aim is to develop in the end an app that offers (hopefully) all of NeHe's tutorials. Feel free to contact me for any comments/suggestions.
+This is a port of [NeHe's tutorials](http://nehe.gamedev.net) for the Android platform. The code is primarily targeted for Android 1.5, and tested on an HTC Magic. My aim is to develop in the end an app that offers (hopefully) all of NeHe's tutorials. Feel free to contact me for any comments/suggestions.
 
 *Update 1*: I have started to work on the NeHe Lessons app. This will eventually replace the other apps, as those will be integrated. In the meantime, I'm leaving the old folders in place, but won't update them anymore.
 
