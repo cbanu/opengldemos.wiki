@@ -8,8 +8,8 @@ This is a port of [NeHe's tutorials](http://nehe.gamedev.net) for the Android pl
 
 QR code for Android Market:
 
-[http://cosminbanu.brite.ro/projects/android/opengl/qrcode.png]
+![App QR Code](http://cosminbanu.brite.ro/projects/android/opengl/qrcode.png)
 
 Screenshots:
 
-[http://cosminbanu.brite.ro/projects/android/opengl/screenshot1.png http://cosminbanu.brite.ro/projects/android/opengl/ss1.png]  [http://cosminbanu.brite.ro/projects/android/opengl/screenshot2.png http://cosminbanu.brite.ro/projects/android/opengl/ss2.png]
+[http://cosminbanu.brite.ro/projects/android/opengl/ss1.png](http://cosminbanu.brite.ro/projects/android/opengl/screenshot1.png)  [http://cosminbanu.brite.ro/projects/android/opengl/ss2.png](http://cosminbanu.brite.ro/projects/android/opengl/screenshot2.png)
